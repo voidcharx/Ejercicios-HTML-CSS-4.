@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f1020;
+    margin: 30px;
+    color: #e4e4f7;
+}
+
+/* Títulos */
+h1, h2 {
+    color: #c4b5fd;
+}
+
+/* Contenedor de la lista */
+ul, ol {
+    background-color: #191a30;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+    max-width: 600px;
+}
+
+/* Productos */
+ul li, ol li {
+    background-color: #252743;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 10px;
+    color: #e0e0ff;
+    border-left: 5px solid #a78bfa;
+    list-style-position: inside;
+    transition: 0.3s ease;
+}
+
+/* Lista desordenada */
+ul li {
+    list-style-type: square;
+}
+
+/* Lista ordenada */
+ol li {
+    list-style-type: decimal;
+}
+
+/* Efecto al pasar el mouse */
+li:hover {
+    background-color: #37365f;
+    border-left-color: #e879f9;
+    transform: translateX(8px);
+    box-shadow: 0 4px 12px rgba(167, 139, 250, 0.2);
+    cursor: pointer;
+}
